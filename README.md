@@ -23,7 +23,7 @@ Limine also lists the EAC kernel in its menu. **Don't use that entry for Fortnit
 - **TPM 2.0** and **IOMMU** (VT-d / AMD-Vi) enabled in the BIOS
 - An **x86-64-v3** CPU (roughly Intel Haswell or AMD Zen and newer)
 
-Run everything in **bash**, not fish.
+Run everything in **bash**
 
 ```bash
 /lib/ld-linux-x86-64.so.2 --help | grep 'x86-64-v3'    # should say "supported"
@@ -97,6 +97,8 @@ echo "ALL SIGNATURES OK"
 ---
 
 ## 3. Secure Boot signing keys
+
+### In my case, i have copied the signing keys from cachyos, which worked perfectly (which is option A) 
 
 Check where you are:
 
